@@ -1,0 +1,35 @@
+name: apkprodukm
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons
+  cupertino_icons: ^1.0.8
+  
+  # Tambahan package
+  http: ^1.2.0
+  image_picker: ^1.0.7
+  file_picker: ^5.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linter untuk kodingan yang rapi
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Bagian assets dan fonts bisa kamu uncomment (hapus tanda pagar) jika dibutuhkan nanti
+  # assets:
+  #   - images/a_dot_burr.jpeg
+  #   - images/a_dot_ham.jpeg
